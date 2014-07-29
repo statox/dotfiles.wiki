@@ -1,0 +1,10 @@
+dotfiles
+Welcome to the dotfiles wiki!
+
+Installation
+
+On a new system clone the repo under ~/.dotfiles
+
+git clone https://github.com:statox/dotfiles ~/.dotfiles
+
+and then execute set-dotfiles.sh
