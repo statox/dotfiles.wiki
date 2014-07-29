@@ -5,6 +5,8 @@ Welcome to the dotfiles wiki!
 
 On a new system clone the repo under ~/.dotfiles
 
-git clone https://github.com:statox/dotfiles ~/.dotfiles
+`git clone https://github.com:statox/dotfiles ~/.dotfiles`
 
-and then execute set-dotfiles.sh
+and then execute scripts/set-dotfiles.sh
+
+`sh scripts/set-dotfiles.sh`
