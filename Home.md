@@ -9,4 +9,4 @@ On a new system clone the repo under ~/.dotfiles
 
 and then execute scripts/set-dotfiles.sh
 
-`sh scripts/set-dotfiles.sh`
+`sh ~/.dotfiles/scripts/set-dotfiles.sh`
