@@ -1,7 +1,7 @@
-dotfiles
+# dotfiles
 Welcome to the dotfiles wiki!
 
-Installation
+## Installation
 
 On a new system clone the repo under ~/.dotfiles
 
