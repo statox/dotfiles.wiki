@@ -7,7 +7,7 @@ On a new system clone the repo under ~/.dotfiles
 
 `git clone https://github.com:statox/dotfiles ~/.dotfiles`
 
-In ~/.dotfiles/scripts/files_list delete files you dont want to be managed with git
+In `~/.dotfiles/scripts/files_list` delete files you dont want to be managed with git
 
 and then execute scripts/set-dotfiles.sh
 
