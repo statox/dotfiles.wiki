@@ -1,7 +1,3 @@
-# dotfiles
+# Dotfiles
 
-This repo allows to sync my dotfiles between several machines.
-
-When cloning and executing the scripts for the first time, the current dotfiles are saved and remplaced by symlinks to the ones in the repo.
-
-To learn how to get started with my dotfiles see the [installation page] (https://github.com/statox/dotfiles/wiki/Installation).
+All the informations needed are in the README
